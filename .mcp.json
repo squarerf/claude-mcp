@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "fetch": {
+      "command": "npx",
+      "args": ["-y", "@mokei/mcp-fetch"]
+    },
+    "screenshot": {
+      "command": "npx",
+      "args": ["-y", "mcp-windows-screenshot"]
+    },
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory"]
+    },
+    "git": {
+      "command": "npx",
+      "args": ["-y", "@cyanheads/git-mcp-server"]
+    },
+    "brave-search": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+      "env": {
+        "BRAVE_API_KEY": "YOUR_API_KEY_HERE"
+      }
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"]
+    },
+    "doi-check": {
+      "command": "npx",
+      "args": ["-y", "@iflow-mcp/tfscharff-doi-mcp"]
+    },
+    "semantic-scholar": {
+      "command": "npx",
+      "args": ["-y", "aira-semanticscholar"]
+    }
+  }
+}
